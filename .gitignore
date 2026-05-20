@@ -1,0 +1,7 @@
+# Ignore the local portable virtual environment
+/.venv/
+/dist/
+
+# Ignore Python runtime cache files
+**/__pycache__/
+**/*.pyc
